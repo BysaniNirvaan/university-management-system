@@ -1,0 +1,168 @@
+# University Management System — DBMS Mini Project
+
+This project is a complete University Management System built using:
+
+- Python (Streamlit) – Frontend UI
+- MySQL – Database
+- Python backend
+- SQL triggers, functions, procedures
+- Environment variables (.env)
+- Modular folder structure
+
+This system helps manage students, departments, courses, faculty, classrooms, and payments.
+
+---------------------------------------------
+# Project Folder Structure
+
+university-management/
+│
+├── backend/
+│   ├── app.py
+│   ├── database.py
+│   ├── config.py
+│
+├── frontend/
+│   ├── Home.py
+│   ├── Students.py
+│   ├── Departments.py
+│   ├── Courses.py
+│   ├── Payments.py
+│   ├── Classrooms.py
+│   ├── static/
+│       ├── styles.css
+│
+├── src/
+│   ├── helpers.py
+│   ├── utils.py
+│
+├── database/
+│   ├── schema.sql
+│
+├── .env
+├── requirements.txt
+├── README.md
+└── run_app.py
+
+---------------------------------------------
+# Technologies Used
+
+Frontend: Streamlit  
+Backend: Python  
+Database: MySQL  
+Styling: Custom CSS  
+Authentication: Admin login  
+Deployment: Localhost / VS Code  
+
+---------------------------------------------
+# Database Features
+
+- Tables
+- Foreign keys
+- Triggers
+- Functions
+- Procedures
+- Sample data
+
+---------------------------------------------
+# Features
+
+STUDENT MODULE:
+- Add student
+- View students
+- Search student
+- Export CSV
+
+DEPARTMENT MODULE:
+- Add department
+- View departments
+
+COURSE MODULE:
+- Add courses
+- Link to faculty & department
+
+CLASSROOM MODULE:
+- Manage classrooms & capacity
+
+PAYMENT MODULE:
+- Add payment
+- Trigger prevents amount > 140000
+- Auto date if missing
+- View all payments
+
+DASHBOARD:
+- Tiles for students, departments, faculty, courses
+- Click to navigate
+
+SQL RUNNER:
+- Execute SQL commands inside app
+- Supports SELECT
+- UPDATE/DELETE only with confirmation
+
+---------------------------------------------
+# Installation Instructions
+
+1. Install Python packages:
+
+pip install -r requirements.txt
+
+2. Import the database:
+
+mysql -u root -p < database/schema.sql
+
+This creates the database:
+university_mgmt
+
+3. Update the .env file:
+
+DB_HOST=8501
+DB_USER=http://localhost:8501/
+DB_PASSWORD=Nirvaan@2005
+DB_NAME=university_mgmt
+
+4. Run the application:
+
+python run_app.py
+
+OR
+
+streamlit run frontend/Home.py
+
+---------------------------------------------
+# Login Details
+
+Username: admin  
+Password: admin123  
+
+---------------------------------------------
+# requirements.txt
+
+streamlit  
+mysql-connector-python  
+python-dotenv  
+pandas  
+
+---------------------------------------------
+# Viva-Friendly Highlights
+
+- Uses SQL triggers
+- Foreign key relationships
+- Stored functions & procedures
+- Modern UI (Streamlit)
+- CSV export
+- Dashboard with metrics
+- Multi-page architecture
+- .env for secure credentials
+
+---------------------------------------------
+# Conclusion
+
+This University Management System is a complete DBMS mini project demonstrating:
+
+- Database design  
+- Backend development  
+- Frontend UI  
+- SQL triggers & procedures  
+- Real-world application  
+
+Perfect for CSE DBMS submissions and portfolio projects.
+
